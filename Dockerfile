@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 ARG TARGETPLATFORM
 # Add basic security through non-root user
 RUN addgroup -S appgroup && adduser -S appuser -G appgroup
